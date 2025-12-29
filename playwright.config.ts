@@ -11,7 +11,15 @@ import { defineConfig, devices } from '@playwright/test';
 /**
  * See https://playwright.dev/docs/test-configuration.
  */
-export default defineConfig({cls
+export default defineConfig({
+  fullyParallel: false,
+  /* Run tests in files in parallel */
+  workers: process.env.CI ? 1 : undefined,
+  reporter:
+    [['allure-playwright']],
+  //['html', { OutputFile: 'test-results/htmlReport.html' }],
+  //['json', { OutputFile: 'test-results/jsonReport.json' }],
+
   use: {
     /* Base URL to use in actions like `await page.goto('/')`. */
     // baseURL: 'http://localhost:3000',

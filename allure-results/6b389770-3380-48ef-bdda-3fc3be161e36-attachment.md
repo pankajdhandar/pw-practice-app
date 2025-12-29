@@ -1,0 +1,399 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e5]:
+  - navigation [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - generic [ref=e10]:
+          - link [ref=e11]:
+            - /url: "#"
+            - img [ref=e13]
+          - link "PW-test" [ref=e21]:
+            - /url: "#"
+            - text: PW-
+            - generic [ref=e22]: test
+        - button "Light" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25] [cursor=pointer]: Light
+          - img [ref=e27] [cursor=pointer]
+      - generic [ref=e33]:
+        - button [ref=e36] [cursor=pointer]:
+          - img [ref=e38] [cursor=pointer]
+        - link [ref=e44]:
+          - /url: "#"
+          - img [ref=e46]
+        - link [ref=e52]:
+          - /url: "#"
+          - img [ref=e54]
+        - generic [ref=e64] [cursor=pointer]: Nick Jones
+  - generic [ref=e65]:
+    - list [ref=e70]:
+      - listitem [ref=e71]:
+        - link "IoT Dashboard" [ref=e72]:
+          - /url: /pages/iot-dashboard
+          - img [ref=e74]
+          - generic: IoT Dashboard
+      - listitem [ref=e79]:
+        - generic [ref=e80]: FEATURES
+      - listitem [ref=e81]:
+        - link "Forms" [ref=e82]:
+          - /url: "#"
+          - img [ref=e84]
+          - generic: Forms
+          - img [ref=e91]
+        - list:
+          - listitem [ref=e96]:
+            - link "Form Layouts" [ref=e97]:
+              - /url: /pages/forms/layouts
+              - generic: Form Layouts
+          - listitem [ref=e98]:
+            - link "Datepicker" [ref=e99]:
+              - /url: /pages/forms/datepicker
+              - generic: Datepicker
+      - listitem [ref=e100]:
+        - link "Modal & Overlays" [ref=e101]:
+          - /url: "#"
+          - img [ref=e103]
+          - generic: Modal & Overlays
+          - img [ref=e111]
+        - list:
+          - listitem [ref=e116]:
+            - link "Dialog" [ref=e117]:
+              - /url: /pages/modal-overlays/dialog
+              - generic: Dialog
+          - listitem [ref=e118]:
+            - link "Window" [ref=e119]:
+              - /url: /pages/modal-overlays/window
+              - generic: Window
+          - listitem [ref=e120]:
+            - link "Popover" [ref=e121]:
+              - /url: /pages/modal-overlays/popover
+              - generic: Popover
+          - listitem [ref=e122]:
+            - link "Toastr" [ref=e123]:
+              - /url: /pages/modal-overlays/toastr
+              - generic: Toastr
+          - listitem [ref=e124]:
+            - link "Tooltip" [ref=e125]:
+              - /url: /pages/modal-overlays/tooltip
+              - generic: Tooltip
+      - listitem [ref=e126]:
+        - link "Extra Components" [ref=e127]:
+          - /url: "#"
+          - img [ref=e129]
+          - generic: Extra Components
+          - img [ref=e138]
+        - list:
+          - listitem [ref=e143]:
+            - link "Calendar" [ref=e144]:
+              - /url: /pages/extra-components/calendar
+              - generic: Calendar
+      - listitem [ref=e145]:
+        - link "Charts" [ref=e146]:
+          - /url: "#"
+          - img [ref=e148]
+          - generic: Charts
+          - img [ref=e155]
+        - list:
+          - listitem [ref=e160]:
+            - link "Echarts" [ref=e161]:
+              - /url: /pages/charts/echarts
+              - generic: Echarts
+      - listitem [ref=e162]:
+        - link "Tables & Data" [ref=e163]:
+          - /url: "#"
+          - img [ref=e165]
+          - generic: Tables & Data
+          - img [ref=e174]
+        - list:
+          - listitem [ref=e179]:
+            - link "Smart Table" [ref=e180]:
+              - /url: /pages/tables/smart-table
+              - generic: Smart Table
+          - listitem [ref=e181]:
+            - link "Tree Grid" [ref=e182]:
+              - /url: /pages/tables/tree-grid
+              - generic: Tree Grid
+      - listitem [ref=e183]:
+        - link "Auth" [ref=e184]:
+          - /url: "#"
+          - img [ref=e186]
+          - generic: Auth
+          - img [ref=e193]
+        - list:
+          - listitem [ref=e198]:
+            - link "Login" [ref=e199]:
+              - /url: /auth/login
+              - generic: Login
+          - listitem [ref=e200]:
+            - link "Register" [ref=e201]:
+              - /url: /auth/register
+              - generic: Register
+          - listitem [ref=e202]:
+            - link "Request Password" [ref=e203]:
+              - /url: /auth/request-password
+              - generic: Request Password
+          - listitem [ref=e204]:
+            - link "Reset Password" [ref=e205]:
+              - /url: /auth/reset-password
+              - generic: Reset Password
+    - generic [ref=e206]:
+      - generic [ref=e209]:
+        - generic [ref=e210]:
+          - generic [ref=e213]:
+            - generic [ref=e216]: 
+            - generic [ref=e217]:
+              - generic [ref=e218]: Light
+              - generic [ref=e219]: "ON"
+          - generic [ref=e222]:
+            - generic [ref=e225]: 
+            - generic [ref=e226]:
+              - generic [ref=e227]: Roller Shades
+              - generic [ref=e228]: "ON"
+          - generic [ref=e231]:
+            - generic [ref=e234]: 
+            - generic [ref=e235]:
+              - generic [ref=e236]: Wireless Audio
+              - generic [ref=e237]: "ON"
+          - generic [ref=e240]:
+            - generic [ref=e243]: 
+            - generic [ref=e244]:
+              - generic [ref=e245]: Coffee Maker
+              - generic [ref=e246]: "ON"
+        - generic [ref=e247]:
+          - generic [ref=e251]:
+            - list [ref=e252]:
+              - listitem [ref=e253]:
+                - link "Temperature" [ref=e254] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e255] [cursor=pointer]: Temperature
+              - listitem [ref=e256]:
+                - link "Humidity" [ref=e257] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e258] [cursor=pointer]: Humidity
+            - generic [ref=e259]:
+              - generic [ref=e261]:
+                - img [ref=e263]
+                - generic [ref=e281]:
+                  - generic [ref=e282]: ° 24
+                  - generic [ref=e283]: Celsius
+                - button [ref=e284] [cursor=pointer]:
+                  - img [ref=e286] [cursor=pointer]
+              - generic [ref=e292]:
+                - generic [ref=e294]:
+                  - radio "" [checked] [ref=e295]
+                  - generic [ref=e297]: 
+                - generic [ref=e299]:
+                  - radio "" [ref=e300]
+                  - generic [ref=e302]: 
+                - generic [ref=e304]:
+                  - radio "" [ref=e305]
+                  - generic [ref=e307]: 
+                - generic [ref=e309]:
+                  - radio "" [ref=e310]
+                  - generic [ref=e312]: 
+            - text: "%    "
+          - generic [ref=e317]:
+            - generic [ref=e318]:
+              - generic [ref=e319]: Consumed
+              - generic [ref=e320]:
+                - text: "816"
+                - generic [ref=e321]: kWh
+            - generic [ref=e322]:
+              - generic [ref=e323]: Spent
+              - generic [ref=e324]:
+                - text: "291"
+                - generic [ref=e325]: USD
+            - button "week" [ref=e327] [cursor=pointer]:
+              - generic [ref=e328] [cursor=pointer]: week
+              - img [ref=e330] [cursor=pointer]
+        - generic [ref=e339]:
+          - generic [ref=e342]:
+            - generic [ref=e344]:
+              - generic [ref=e345]: Room Management
+              - img [ref=e347]:
+                - generic [ref=e408]:
+                  - generic: Kitchen
+                - generic [ref=e412]:
+                  - generic: Bedroom
+                - generic [ref=e416]:
+                  - generic: Hallway
+                - generic [ref=e420]:
+                  - generic: Living Room
+            - generic [ref=e425]:
+              - generic [ref=e426]: My Playlist
+              - generic [ref=e427]:
+                - generic [ref=e430]:
+                  - heading "Harder" [level=4] [ref=e431]
+                  - generic [ref=e432]: Daft Punk
+                - slider [ref=e434]: "0"
+                - generic [ref=e435]:
+                  - generic [ref=e436]: 00:00
+                  - generic [ref=e437]: "- 00:30"
+                - generic [ref=e438]:
+                  - button [ref=e439] [cursor=pointer]:
+                    - img [ref=e441] [cursor=pointer]
+                  - button [ref=e446] [cursor=pointer]:
+                    - img [ref=e448] [cursor=pointer]
+                  - button [ref=e453] [cursor=pointer]:
+                    - img [ref=e455] [cursor=pointer]
+                  - button [ref=e461] [cursor=pointer]:
+                    - img [ref=e463] [cursor=pointer]
+                  - button [ref=e468] [cursor=pointer]:
+                    - img [ref=e470] [cursor=pointer]
+              - generic [ref=e477]:
+                - button [ref=e478] [cursor=pointer]:
+                  - img [ref=e480] [cursor=pointer]
+                - slider [ref=e487]: "100"
+                - button [ref=e489] [cursor=pointer]:
+                  - img [ref=e491] [cursor=pointer]
+          - generic [ref=e501]:
+            - list [ref=e502]:
+              - listitem [ref=e503]:
+                - link "Contacts" [ref=e504] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e505] [cursor=pointer]: Contacts
+              - listitem [ref=e506]:
+                - link "Recent" [ref=e507] [cursor=pointer]:
+                  - /url: ""
+                  - generic [ref=e508] [cursor=pointer]: Recent
+            - list [ref=e510]:
+              - listitem [ref=e511]:
+                - generic [ref=e515]:
+                  - generic [ref=e516]: Nick Jones
+                  - generic [ref=e517]: mobile
+                - img [ref=e519]
+              - listitem [ref=e524]:
+                - generic [ref=e528]:
+                  - generic [ref=e529]: Eva Moor
+                  - generic [ref=e530]: home
+                - img [ref=e532]
+              - listitem [ref=e537]:
+                - generic [ref=e541]:
+                  - generic [ref=e542]: Jack Williams
+                  - generic [ref=e543]: mobile
+                - img [ref=e545]
+              - listitem [ref=e550]:
+                - generic [ref=e554]:
+                  - generic [ref=e555]: Lee Wong
+                  - generic [ref=e556]: mobile
+                - img [ref=e558]
+              - listitem [ref=e563]:
+                - generic [ref=e567]:
+                  - generic [ref=e568]: Alan Thompson
+                  - generic [ref=e569]: home
+                - img [ref=e571]
+              - listitem [ref=e576]:
+                - generic [ref=e580]:
+                  - generic [ref=e581]: Kate Martinez
+                  - generic [ref=e582]: work
+                - img [ref=e584]
+          - generic [ref=e589]:
+            - generic [ref=e591]:
+              - generic [ref=e592]: Solar Energy Consumption
+              - generic [ref=e597]:
+                - generic [ref=e598]: 6.421 kWh
+                - generic [ref=e599]:
+                  - generic [ref=e600]: out of
+                  - text: 8.421 kWh
+            - generic [ref=e602]:
+              - generic [ref=e604]:
+                - generic [ref=e605]: UI Kitten
+                - generic [ref=e606]: "UI Kitten is a framework that contains a set of commonly used UI components styled in a similar way. The most awesome thing: you can change themes on the fly by just passing a different set of variables. 100% native. Give our kitten a try!"
+              - generic [ref=e607]:
+                - link [ref=e608]:
+                  - /url: https://akveo.github.io/react-native-ui-kitten?utm_campaign=ui_kitten%20-%20home%20-%20ngx_admin%20code%20embed&utm_source=ngx_admin&utm_medium=embedded&utm_content=iot_dashboard_kitten_card
+                  - img [ref=e610]
+                - link "" [ref=e615]:
+                  - /url: https://itunes.apple.com/us/app/kitten-tricks/id1246143230
+                  - generic [ref=e616]: 
+                - link "" [ref=e617]:
+                  - /url: https://play.google.com/store/apps/details?id=com.akveo.kittenTricks
+                  - generic [ref=e618]: 
+                - link [ref=e619]:
+                  - /url: https://github.com/akveo/react-native-ui-kitten
+                  - img [ref=e621]
+          - generic [ref=e625]:
+            - generic [ref=e628]:
+              - generic [ref=e629]: Traffic Consumption
+              - button "month" [ref=e631] [cursor=pointer]:
+                - generic [ref=e632] [cursor=pointer]: month
+                - img [ref=e634] [cursor=pointer]
+            - generic [ref=e645]:
+              - generic [ref=e646]: New York
+              - generic [ref=e647]: Mon 29 May
+              - generic [ref=e648]:
+                - generic [ref=e649]: 20°
+                - img [ref=e651]
+              - generic [ref=e664]:
+                - generic [ref=e665]:
+                  - generic [ref=e666]: max
+                  - generic [ref=e667]: 23°
+                - generic [ref=e668]:
+                  - generic [ref=e669]: min
+                  - generic [ref=e670]: 19°
+                - generic [ref=e671]:
+                  - generic [ref=e672]: wind
+                  - generic [ref=e673]: 4 km/h
+                - generic [ref=e674]:
+                  - generic [ref=e675]: hum
+                  - generic [ref=e676]: 87%
+              - generic [ref=e677]:
+                - generic [ref=e678]:
+                  - generic [ref=e679]: Sun
+                  - generic [ref=e680]: 
+                  - generic [ref=e681]: 17°
+                - generic [ref=e682]:
+                  - generic [ref=e683]: Mon
+                  - generic [ref=e684]: 
+                  - generic [ref=e685]: 19°
+                - generic [ref=e686]:
+                  - generic [ref=e687]: Tue
+                  - generic [ref=e688]: 
+                  - generic [ref=e689]: 22°
+                - generic [ref=e690]:
+                  - generic [ref=e691]: Wed
+                  - generic [ref=e692]: 
+                  - generic [ref=e693]: 21°
+          - generic [ref=e696]:
+            - generic [ref=e697]:
+              - text: Security Cameras
+              - button "" [ref=e698] [cursor=pointer]:
+                - generic [ref=e699] [cursor=pointer]: 
+              - button [ref=e700] [cursor=pointer]:
+                - img [ref=e702] [cursor=pointer]
+            - generic [ref=e711]:
+              - generic [ref=e713]: "Camera #1"
+              - generic [ref=e715]: "Camera #2"
+              - generic [ref=e717]: "Camera #3"
+              - generic [ref=e719]: "Camera #4"
+            - generic [ref=e721]:
+              - generic [ref=e722]:
+                - img [ref=e724]
+                - text: Pause
+              - generic [ref=e731]:
+                - img [ref=e733]
+                - text: Logs
+              - generic [ref=e743]:
+                - img [ref=e745]
+                - text: Search
+              - generic [ref=e750]:
+                - img [ref=e752]
+                - text: Setup
+      - navigation [ref=e759]:
+        - generic [ref=e760]:
+          - generic [ref=e761]:
+            - text: Created with ♥ by
+            - link "Akveo" [ref=e763]:
+              - /url: https://akveo.page.link/8V2f
+            - text: "2019"
+          - generic [ref=e764]:
+            - link "" [ref=e765]:
+              - /url: "#"
+            - link "" [ref=e766]:
+              - /url: "#"
+            - link "" [ref=e767]:
+              - /url: "#"
+            - link "" [ref=e768]:
+              - /url: "#"
+```

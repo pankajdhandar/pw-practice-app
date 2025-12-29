@@ -2,6 +2,7 @@ import { test, expect } from '@playwright/test';
 import { PageManager } from '../page-object/pageManager';
 import { NavigationPage } from '../page-object/navigationPage';
 import { FormLayoutPage } from '../page-object/formLayoutPage';
+
 import { faker } from '@faker-js/faker';
 
 
@@ -25,6 +26,9 @@ test('parametrized method', async ({ page }) => {
     const onformLayoutPage = new FormLayoutPage(page);
     await pm.navigateTo().formLayoutPage()
     await pm.onFormLayoutPage().submitUsingTheGridForm('test@1234.com', 'test1234', 'Option 2');
+    await pm.navigateTo().datepickerPage();
+    //await pm.onDatepickerPage().selectCommonDatePickerDateFromToday(10);
+    //await pm.onDatepickerPage().selectCommonDatePickerWithrangeFromToday(20);
     await onformLayoutPage.submitInlineForm(randomFullName, randomEmail, true)
 
 
